@@ -3,76 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Personal academic and research website.">
-  <title>Your Name | Personal Website</title>
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #fff; --text: #252b33; --muted: #626d7b;
-      --accent: #245a83; --line: #dfe5eb; --surface: #f4f6f8;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg: #14181e; --text: #e5e9ee; --muted: #a4aeba;
-        --accent: #93c5ef; --line: #333c47; --surface: #20262e; }
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--bg); color: var(--text);
-      font: 16px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    .container { width: min(920px, calc(100% - 48px)); margin: auto; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    header { border-bottom: 1px solid var(--line); }
-    nav { display: flex; justify-content: space-between; align-items: center;
-      gap: 16px; padding: 18px 0; flex-wrap: wrap; }
-    .brand { font-weight: 650; color: var(--text); }
-    .nav-links, .links { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; }
-    .nav-links { font-size: .87rem; }
-    .nav-links a { color: var(--muted); }
-    .intro { display: grid; grid-template-columns: 1fr 170px; gap: 48px;
-      align-items: start; padding: 54px 0 40px; }
-    h1, h2, h3, p { margin: 0; }
-    h1 { font-size: clamp(2rem, 5vw, 2.7rem); letter-spacing: -.045em; line-height: 1.15; }
-    .affiliation { color: var(--muted); margin: 8px 0 19px; }
-    .bio { margin-bottom: 15px; }
-    .links { font-size: .88rem; margin-top: 16px; }
-    .placeholder-link { color: var(--muted); }
-    .portrait { aspect-ratio: 1; border-radius: 12px; width: 100%; object-fit: cover; }
-    .image-placeholder { background: var(--surface); border: 1px solid var(--line);
-      display: grid; place-items: center; color: var(--muted); font-size: .8rem; }
-    section:not(.intro) { border-top: 1px solid var(--line); padding: 30px 0; scroll-margin-top: 16px; }
-    h2 { font-size: 1.35rem; letter-spacing: -.025em; font-weight: 650; margin-bottom: 19px; }
-    h3 { font-size: 1rem; font-weight: 650; line-height: 1.45; }
-    .muted { color: var(--muted); }
-    .news-row { display: grid; grid-template-columns: 110px 1fr; gap: 12px; margin: 9px 0; }
-    .news-row time, .meta { color: var(--muted); font-size: .88rem; }
-    .entry { display: grid; grid-template-columns: 160px 1fr; gap: 23px; padding: 8px 0 20px; align-items: start; }
-    .entry + .entry { border-top: 1px solid var(--line); padding-top: 22px; }
-    .thumb { width: 100%; aspect-ratio: 16/10; border-radius: 7px; object-fit: cover; }
-    .entry p { margin-top: 6px; font-size: .92rem; }
-    .entry .meta { font-size: .85rem; }
-    .entry .links { margin-top: 9px; }
-    .experience { display: grid; grid-template-columns: 1fr auto; gap: 12px; }
-    .experience p { margin-top: 5px; }
-    footer { padding: 24px 0 35px; border-top: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
-    @media (max-width: 600px) {
-      .container { width: calc(100% - 36px); }
-      nav { gap: 10px; }
-      .intro { grid-template-columns: 1fr; gap: 20px; padding: 30px 0; }
-      .portrait { width: 120px; grid-row: 1; }
-      .entry { grid-template-columns: 1fr; gap: 12px; }
-      .thumb { max-width: 230px; }
-      .news-row { grid-template-columns: 85px 1fr; }
-      .experience { grid-template-columns: 1fr; gap: 4px; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  </style>
+  <meta name="description" content="Luke Milan - AI/ML Research">
+  <title>Luke Milan - AI/ML Research</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <header>
     <nav class="container" aria-label="Main navigation">
-      <a class="brand" href="#about">Your Name</a>
+      <a class="brand" href="#about">Luke Milan</a>
+
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#news">News</a>
@@ -82,16 +22,19 @@
       </div>
     </nav>
   </header>
+
   <main class="container">
+
     <section class="intro" id="about" aria-labelledby="name">
       <div>
-        <h1 id="name">Your Name</h1>
-        <p class="affiliation">[Affiliation / Position]</p>
+        <h1 id="name">Luke Milan - AI/ML Research</h1>
+
+        <p class="affiliation">High school student at The John Cooper School</p>
+
         <p class="bio">[Short biography and academic background.]</p>
         <p class="bio">[Research interests and current work.]</p>
+
         <div class="links" aria-label="Profile links">
-          <!-- Replace each placeholder span with an anchor when you have a URL.
-               Example: <a href="mailto:you@example.com">Email</a> -->
           <span class="placeholder-link">Email</span>
           <a href="https://github.com/lmrepos">GitHub</a>
           <span class="placeholder-link">Google Scholar</span>
@@ -99,49 +42,86 @@
           <span class="placeholder-link">CV</span>
         </div>
       </div>
-      <!-- Replace the following div with <img class="portrait" src="assets/profile.jpg" alt="Your Name"> -->
-      <div class="portrait image-placeholder" role="img" aria-label="Profile photo placeholder">Profile photo</div>
+
+      <div class="portrait image-placeholder" role="img" aria-label="Profile photo placeholder">
+        Profile photo
+      </div>
     </section>
+
     <section id="news">
       <h2>News</h2>
-      <!-- Duplicate this row for future updates. -->
-      <div class="news-row"><span class="muted">[Month Year]</span><span>[Update or announcement.]</span></div>
+
+      <div class="news-row">
+        <span class="muted">[Month Year]</span>
+        <span>[Update or announcement.]</span>
+      </div>
     </section>
+
     <section id="research">
       <h2>Research &amp; Experience</h2>
+
       <article class="experience">
-        <div><h3>[Research Group / Organization]</h3>
+        <div>
+          <h3>[Research Group / Organization]</h3>
           <p class="meta">[Position / Advisor]</p>
-          <p>[Description of research or work.]</p></div>
+          <p>[Description of research or work.]</p>
+        </div>
+
         <span class="meta">[Start – End]</span>
       </article>
     </section>
+
     <section id="publications">
       <h2>Publications</h2>
-      <!-- Duplicate the article for each publication. Replace the thumbnail div with an img when ready. -->
+
       <article class="entry">
-        <div class="thumb image-placeholder" role="img" aria-label="Paper thumbnail placeholder">Figure</div>
+        <div class="thumb image-placeholder" role="img" aria-label="Paper thumbnail placeholder">
+          Figure
+        </div>
+
         <div>
           <h3>[Paper Title]</h3>
           <p class="meta">[Authors]</p>
           <p class="meta">[Venue / Year]</p>
           <p>[Brief summary of the paper.]</p>
-          <div class="links"><span class="placeholder-link">Paper</span><span class="placeholder-link">Project Page</span><span class="placeholder-link">Code</span></div>
+
+          <div class="links">
+            <span class="placeholder-link">Paper</span>
+            <span class="placeholder-link">Project Page</span>
+            <span class="placeholder-link">Code</span>
+          </div>
         </div>
       </article>
     </section>
+
     <section id="projects">
       <h2>Projects</h2>
+
       <article class="entry">
-        <div class="thumb image-placeholder" role="img" aria-label="Project thumbnail placeholder">Preview</div>
+        <div class="thumb image-placeholder" role="img" aria-label="Project thumbnail placeholder">
+          Preview
+        </div>
+
         <div>
-          <h3>[Project Title]</h3>
-          <p>[Brief description of the project.]</p>
-          <div class="links"><span class="placeholder-link">Repository</span><span class="placeholder-link">Demo</span></div>
+          <h3><a href="https://github.com/lmrepos/pathfinder">Pathfinder</a></h3>
+
+          <p>
+            An interactive pathfinding visualizer for exploring optimal routes in grid-based
+            and open-world environments, featuring customizable obstacles, weighted cells,
+            and path smoothing.
+          </p>
+
+          <div class="links">
+            <a href="https://github.com/lmrepos/pathfinder">Repository</a>
+          </div>
         </div>
       </article>
     </section>
+
   </main>
-  <footer class="container">Your Name · <a href="#about">Back to top ↑</a></footer>
+
+  <footer class="container">
+    Luke Milan · <a href="#about">Back to top ↑</a>
+  </footer>
 </body>
 </html>
